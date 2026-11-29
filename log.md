@@ -2730,3 +2730,6 @@
 
 ## [2026-11-29] session | mikecirasola
 [[04_SESSIONS/2026-11-29-1717-mikecirasola]]
+
+## [2026-11-29] session | mikecirasola
+[[04_SESSIONS/2026-11-29-1718-mikecirasola]]
